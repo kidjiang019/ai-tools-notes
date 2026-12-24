@@ -1,2 +1,29 @@
 # ai-tools-notes
+
+Short write-ups of AI tools and small scripts I have tried. One entry per tool: what I used it for, what worked, what did not.
+
+## Format
+
+```
+### <tool name>
+- Used for:
+- Good:
+- Not so good:
+- Would I use it again:
+```
+
+## Notes so far
+
+### Local LLM runners
+- Used for: quick offline summaries
+- Good: private, no API bill
+- Not so good: slow on a laptop without a decent GPU
+
+### CLI coding assistants
+- Used for: boilerplate and small refactors
+- Good: fast for repetitive edits
+- Not so good: needs careful review, sometimes confidently wrong
+
+More to come as I try things.
+# ai-tools-notes
 Short notes on AI tools I have tried.
