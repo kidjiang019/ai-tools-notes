@@ -27,3 +27,7 @@ Short write-ups of AI tools and small scripts I have tried. One entry per tool: 
 More to come as I try things.
 # ai-tools-notes
 Short notes on AI tools I have tried.
+
+## 2026-12-26
+- 把长提示词拆成小步骤后，输出稳定不少。
+- 下一步整理几个常用的小脚本模板。
